@@ -7,7 +7,7 @@ dependencies:
   - cxx-compiler
   # Host dependencies
   - nlohmann_json
-  - xeus-zmq>=4.0,<=5.0
+  - xeus-zmq>=5.0,<=6.0
   - sqlite
   - sqlitecpp
   - cpp-tabulate=1.5
